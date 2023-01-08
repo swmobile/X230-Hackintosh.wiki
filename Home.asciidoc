@@ -1,0 +1,2 @@
+Welcome to the X230-Hackintosh wiki!
+My efi backup
